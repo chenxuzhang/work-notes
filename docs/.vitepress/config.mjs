@@ -36,7 +36,8 @@ export default defineConfig({
       { text: '🐛 踩坑排错', link: '/bugs/' },
       { text: '💡 方案实现', link: '/solutions/' },
       { text: '📋 常用备忘', link: '/cheatsheets/' },
-      { text: '🔬 原理剖析', link: '/internals/' }
+      { text: '🔬 原理剖析', link: '/internals/' },
+      { text: '🧠 AI 工程', link: '/ai-engineering/' }
     ],
 
     // 左侧分类侧边栏
@@ -77,6 +78,15 @@ export default defineConfig({
           items: [
             { text: 'opencode run 会话压缩：何时触发', link: '/internals/opencode-v1.18.12/opencode-v1.18.12-compaction' },
             { text: 'opencode run 会话压缩：哪些保留，哪些摘要', link: '/internals/opencode-v1.18.12/opencode-v1.18.12-run-compaction-retention' }
+          ]
+        }
+      ],
+      '/ai-engineering/': [
+        {
+          text: 'AI 工程与概念',
+          items: [
+            { text: '分类索引', link: '/ai-engineering/' },
+            { text: '从 Agent 到 Harness：概念演进与工程分层', link: '/ai-engineering/agent-to-harness-evolution' }
           ]
         }
       ]
