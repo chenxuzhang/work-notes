@@ -5,3 +5,4 @@
 ## 文章列表
 
 - [从 Agent 到 Harness：AI 智能体概念演进与工程分层](./agent-to-harness-evolution.md)
+- [Function Calling、原生 Tools 与 MCP：Harness 如何串联工具调用闭环](./function-calling-tools-and-mcp.md)

@@ -86,7 +86,8 @@ export default defineConfig({
           text: 'AI 工程与概念',
           items: [
             { text: '分类索引', link: '/ai-engineering/' },
-            { text: '从 Agent 到 Harness：概念演进与工程分层', link: '/ai-engineering/agent-to-harness-evolution' }
+            { text: '从 Agent 到 Harness：概念演进与工程分层', link: '/ai-engineering/agent-to-harness-evolution' },
+            { text: 'Harness 中的原生 Tools 与 MCP', link: '/ai-engineering/function-calling-tools-and-mcp' }
           ]
         }
       ]
