@@ -1,11 +1,16 @@
 import { defineConfig } from 'vitepress'
 
+// 对应 GitHub 仓库名
+const base = '/work-notes/'
+
 export default defineConfig({
   title: "Work Notes",
   description: "工作踩坑与实用备忘，拿来即用",
-  
-  // 对应 GitHub 仓库名
-  base: '/work-notes/',
+  base,
+  head: [
+    ['link', { rel: 'icon', type: 'image/png', sizes: '64x64', href: `${base}favicon.png` }],
+    ['link', { rel: 'icon', type: 'image/svg+xml', sizes: 'any', href: `${base}favicon.svg` }]
+  ],
 
   // 显示最近更新时间（依赖 git commit）
   lastUpdated: true,
