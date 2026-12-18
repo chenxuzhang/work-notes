@@ -93,7 +93,8 @@ export default defineConfig({
             { text: '分类索引', link: '/ai-engineering/' },
             { text: '从 Agent 到 Harness：概念演进与工程分层', link: '/ai-engineering/agent-to-harness-evolution' },
             { text: 'Harness 中的原生 Tools 与 MCP', link: '/ai-engineering/function-calling-tools-and-mcp' },
-            { text: 'Code Mode：程序化工具调用', link: '/ai-engineering/code-mode-programmatic-tool-calling' }
+            { text: 'Code Mode：程序化工具调用', link: '/ai-engineering/code-mode-programmatic-tool-calling' },
+            { text: 'MCP 与 Skill：能力与经验', link: '/ai-engineering/mcp-vs-skill-evolution' }
           ]
         }
       ]
